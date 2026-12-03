@@ -234,8 +234,8 @@ burns a full block minute of cost.
 ### Dashboard
 
 The main charts are also in a Tableau dashboard built from `tableau/dashboard_data.csv`
-(one long file, each sheet filters on the `chart` column). Link: to be added once it's
-published on Tableau Public.
+(one long file, each sheet filters on the `chart` column):
+[Where American's DFW Hub Loses Time on Tableau Public](https://public.tableau.com/app/profile/likhit.vardhan.chiliveri/viz/Book5_17942551669190/WhereAmericansDFWhublosestime).
 
 ## What I'd recommend
 
