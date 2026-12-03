@@ -3,10 +3,17 @@
 SQL project on U.S. DOT on-time data, Jan 2024 to Aug 2026. Everything is done in PostgreSQL;
 Python only downloads the files, loads them and draws the charts at the end.
 
-I live near DFW and fly out of it a lot, and in my transportation operations job at UNT I
-spend a lot of time on "why is this late" questions, so I wanted to see whether the data
-backs up the feeling that DFW is always running behind. It does. American is the biggest
-carrier at DFW by a lot (it's their largest hub), so that's the focus.
+**Why I did this.** My brother lives in New York and flies into DFW every month or two,
+usually on a budget airline. I'm the one driving from Denton to pick him up or drop him off,
+and more than once I've made it back home only for him to call and say the flight was
+cancelled, or that he got bumped because the airline swapped in a smaller plane. After
+enough of those trips I wanted to know whether DFW really runs late or we were just unlucky.
+My transportation operations job at UNT is also mostly "why is this late" questions, so this
+felt like the right data to dig into.
+
+It does run late. American flies about 79% of DFW's departures (it's their largest hub), so
+that's where most of the delay is and that's the focus here. One thing this data can't show
+is who gets bumped or why, so that part stays my brother's story, not a finding.
 
 **Questions**
 
